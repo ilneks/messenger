@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/messenger/static/css/main.81603ac4.css",
+    "main.js": "/messenger/static/js/main.16177777.js",
+    "static/js/453.2c62c249.chunk.js": "/messenger/static/js/453.2c62c249.chunk.js",
+    "index.html": "/messenger/index.html",
+    "main.81603ac4.css.map": "/messenger/static/css/main.81603ac4.css.map",
+    "main.16177777.js.map": "/messenger/static/js/main.16177777.js.map",
+    "453.2c62c249.chunk.js.map": "/messenger/static/js/453.2c62c249.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.81603ac4.css",
+    "static/js/main.16177777.js"
+  ]
+}
